@@ -1,6 +1,6 @@
 ******Welcome to the Engineer-Data-in-Google-Cloud-Lab-Practice-Notes- wiki!******
 
-1st Milestone ( via **_GCP Console_** ): 
+1st Milestone ( via **_GCP Console_** , Dataset : https://www.en.advertisercommunity.com/t5/Articles/Introducing-the-Google-Analytics-Sample-Dataset-for-BigQuery/ba-p/1676331#, https://shop.googlemerchandisestore.com/): 
 > * Creating a Data Transformation Pipeline with Cloud Dataprep
 
 # **Dataprep by Trifacta ( Starter, Professional, and Enterprise editions )**
@@ -168,3 +168,16 @@ Features Include:
 <img width="412" alt="Screenshot 2023-10-31 at 1 51 59 PM" src="https://github.com/Khyati-Bareja/Engineer-Data-in-Google-Cloud-Lab-Practice-Notes-/assets/117713327/c48dad6a-b61d-476d-8b61-d09c44631172">
 
 > > * > click Run.
+
+> > **_Task: Running Cloud Dataprep jobs to BigQuery_**
+
+> > * > In the Run Job page, select Dataflow + Bigquery for your Running Environment.
+> > * > Under Publishing Actions, click on Edit on the right of Create-CSV.
+> > * > In the following page, select BigQuery from the left hand menu.
+> > * > Select your ecommerce dataset.
+> > * > Click Create a New Table from the panel on the right.
+> > * > Name your table revenue_reporting.
+> > * > Select Drop the Table every run.
+> > * > Click on Update.
+> > * > Click RUN.
+> > * > Once your Cloud Dataprep job is completed, refresh your BigQuery page and confirm that the output table revenue_reporting exists.
