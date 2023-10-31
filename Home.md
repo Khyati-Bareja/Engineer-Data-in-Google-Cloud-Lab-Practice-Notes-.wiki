@@ -3,7 +3,7 @@ Welcome to the Engineer-Data-in-Google-Cloud-Lab-Practice-Notes- wiki!
 1st Milestone: 
 > * Creating a Data Transformation Pipeline with Cloud Dataprep
 
-# **Dataprep by Trifacta ( Starter, Professional, and Enterprise editions )****
+# **Dataprep by Trifacta ( Starter, Professional, and Enterprise editions )**
 
 Dataprep by Trifacta is an intelligent data service for visually exploring, cleaning, and preparing structured and unstructured data 
 for analysis, reporting, and machine learning. 
